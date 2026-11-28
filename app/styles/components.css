@@ -849,6 +849,10 @@ tr.is-paid td.amount {
   color: var(--muted);
 }
 
+.bill-item .bill-when {
+  white-space: normal;
+}
+
 @media (max-width: 1080px) {
   .tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
